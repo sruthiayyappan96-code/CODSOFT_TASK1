@@ -30,13 +30,6 @@ Build a model that predicts the **genre of a movie** from its plot description (
 ## 🛠️ Tools & Libraries
 Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter Notebook
 
-## 📁 Files
-```
-CODSOFT_TASK1/
-├── Movie Genre Classification.ipynb
-└── README.md
-```
-
 ## ▶️ How to Run
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
